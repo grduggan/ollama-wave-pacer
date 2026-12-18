@@ -1,0 +1,9 @@
+.dev.vars
+.env
+.env.*
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+*.lock
+ollama_wave_ledger.json
